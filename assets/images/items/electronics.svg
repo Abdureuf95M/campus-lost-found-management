@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" role="img" aria-label="Laptop and scientific calculator illustration">
+  <rect width="400" height="260" fill="#F0FDF4" />
+  <circle cx="330" cy="48" r="36" fill="#DCFCE7" />
+  <rect x="85" y="54" width="210" height="132" rx="10" fill="#1F2937" />
+  <rect x="97" y="66" width="186" height="106" rx="4" fill="#FFFFFF" />
+  <rect x="115" y="84" width="90" height="10" rx="5" fill="#14532D" opacity="0.85" />
+  <rect x="115" y="102" width="140" height="7" rx="3.5" fill="#16A34A" opacity="0.4" />
+  <rect x="115" y="116" width="118" height="7" rx="3.5" fill="#9CA3AF" opacity="0.5" />
+  <path d="M64 190 H316 L302 204 H78 Z" fill="#374151" />
+  <rect x="246" y="104" width="76" height="114" rx="10" fill="#14532D" stroke="#FFFFFF" stroke-width="3" />
+  <rect x="258" y="118" width="52" height="24" rx="4" fill="#DCFCE7" />
+  <rect x="258" y="152" width="14" height="12" rx="2" fill="#FFFFFF" opacity="0.85" />
+  <rect x="277" y="152" width="14" height="12" rx="2" fill="#FFFFFF" opacity="0.85" />
+  <rect x="296" y="152" width="14" height="12" rx="2" fill="#16A34A" />
+  <rect x="258" y="170" width="14" height="12" rx="2" fill="#FFFFFF" opacity="0.85" />
+  <rect x="277" y="170" width="14" height="12" rx="2" fill="#FFFFFF" opacity="0.85" />
+  <rect x="296" y="170" width="14" height="12" rx="2" fill="#16A34A" />
+  <rect x="258" y="188" width="33" height="12" rx="2" fill="#FFFFFF" opacity="0.85" />
+  <rect x="296" y="188" width="14" height="12" rx="2" fill="#16A34A" />
+</svg>

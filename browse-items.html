@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Browse and filter sample found items across Arba Minch University campuses."
+  />
+  <title>Browse Found Items — AMU Campus Lost &amp; Found</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-base-path="." data-page="browse-items">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Responsive Navigation Header -->
+  <header class="site-header" id="site-header">
+    <div class="container">
+      <nav class="navbar" aria-label="Primary navigation">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="7" />
+              <path d="M21 21l-4.35-4.35" />
+              <path d="M8.5 11l1.7 1.7L13.8 9" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-title">AMU Lost &amp; Found</span>
+            <span class="brand-subtitle">Arba Minch University</span>
+          </span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+          aria-label="Toggle navigation menu"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+
+        <div class="nav-menu" id="nav-menu">
+          <ul class="nav-links">
+            <li><a class="nav-link" href="index.html">Home</a></li>
+            <li><a class="nav-link nav-link--active" href="browse-items.html" aria-current="page">Browse Items</a></li>
+            <li><a class="nav-link" href="index.html#how-it-works">How It Works</a></li>
+          </ul>
+          <div class="nav-actions">
+            <a class="btn btn--ghost btn--sm" href="login.html">Login</a>
+            <a class="btn btn--primary btn--sm" href="register.html">Register</a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-header-band" aria-labelledby="browse-heading">
+      <div class="container">
+        <span class="section-eyebrow">Campus Found Belongings</span>
+        <h1 id="browse-heading">Browse Found Items</h1>
+        <p>
+          Search and filter found belongings turned in across Arba Minch University campuses. Private verification clues and finder contact information are never shown publicly.
+        </p>
+      </div>
+    </section>
+
+    <section class="browse-section" aria-label="Search, filters, and found items list">
+      <div class="container">
+        <div class="notice-banner notice-banner--info" role="note">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" />
+            <line x1="12" y1="16" x2="12" y2="12" />
+            <line x1="12" y1="8" x2="12.01" y2="8" />
+          </svg>
+          <span>
+            <strong>Phase 1 Sample Dataset:</strong> Items listed below are illustrative JavaScript sample entries for frontend demonstration, not live records from a database.
+          </span>
+        </div>
+
+        <!-- Search & Filter Controls -->
+        <div class="card filter-panel">
+          <form class="filter-grid" id="browse-filter-form" role="search" aria-label="Filter found items">
+            <div class="form-group">
+              <label class="form-label" for="search-items">Search by Item Name</label>
+              <input
+                class="form-control"
+                id="search-items"
+                type="search"
+                placeholder="e.g., Calculator, ID Card, Wallet..."
+                autocomplete="off"
+              />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="filter-category">Category</label>
+              <select class="form-control" id="filter-category">
+                <option value="">All Categories</option>
+                <option value="electronics">Electronics</option>
+                <option value="id-cards">Identification Cards</option>
+                <option value="bags">Bags</option>
+                <option value="wallets">Wallets</option>
+                <option value="books">Books</option>
+                <option value="other">Other Belongings</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="filter-location">Campus Location</label>
+              <select class="form-control" id="filter-location">
+                <option value="">All Campuses</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="filter-date">Date Found (From)</label>
+              <input class="form-control" id="filter-date" type="date" />
+            </div>
+
+            <div class="form-group">
+              <button class="btn btn--ghost" id="clear-filters-btn" type="button">
+                Clear Filters
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Results Toolbar -->
+        <div class="results-toolbar">
+          <p class="results-count" id="results-count" aria-live="polite">
+            Showing sample found items
+          </p>
+          <a class="text-link" href="report-found.html">Found something on campus? Report it &rarr;</a>
+        </div>
+
+        <!-- Found Items Grid -->
+        <div class="items-grid" id="items-grid"></div>
+
+        <!-- Empty Results State -->
+        <div class="card empty-state" id="empty-state" hidden>
+          <span class="icon-box" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+            </svg>
+          </span>
+          <h2>No Matching Found Items</h2>
+          <p>
+            No sample items matched your current search or filter combination. Try clearing one or more filters, or submit a lost item report.
+          </p>
+          <button class="btn btn--secondary" id="empty-reset-btn" type="button">
+            Clear All Filters
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2 class="footer-brand">AMU Campus Lost &amp; Found</h2>
+          <p class="footer-desc">
+            A dedicated university service platform helping Arba Minch University students and staff report, search, verify, and reclaim lost belongings across campus.
+          </p>
+          <span class="footer-uni-tag">Arba Minch University Community Service</span>
+        </div>
+
+        <nav aria-label="Footer platform links">
+          <h3 class="footer-heading">Platform Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="browse-items.html">Browse Items</a></li>
+            <li><a href="report-lost.html">Report Lost Item</a></li>
+            <li><a href="report-found.html">Report Found Item</a></li>
+            <li><a href="index.html#how-it-works">How It Works</a></li>
+          </ul>
+        </nav>
+
+        <nav aria-label="Footer account and portal links">
+          <h3 class="footer-heading">Account &amp; Portals</h3>
+          <ul class="footer-links">
+            <li><a href="login.html">Login</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="dashboard.html">User Dashboard</a></li>
+            <li><a href="my-reports.html">My Reports</a></li>
+            <li><a href="admin/dashboard.html">Admin Portal</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="current-year">2026</span> AMU Campus Lost &amp; Found Management System.</span>
+        <span>Built for Arba Minch University &mdash; Phase 1 Frontend Foundation.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="api/items-data.php"></script>
+  <script defer src="assets/js/main.js"></script>
+  <script defer src="assets/js/pages/browse.js"></script>
+</body>
+</html>

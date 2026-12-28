@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Registration prototype for Arba Minch University students and staff on the Campus Lost & Found Management System."
+  />
+  <title>Register — AMU Campus Lost &amp; Found</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-base-path="." data-page="register">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Responsive Navigation Header -->
+  <header class="site-header" id="site-header">
+    <div class="container">
+      <nav class="navbar" aria-label="Primary navigation">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="7" />
+              <path d="M21 21l-4.35-4.35" />
+              <path d="M8.5 11l1.7 1.7L13.8 9" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-title">AMU Lost &amp; Found</span>
+            <span class="brand-subtitle">Arba Minch University</span>
+          </span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+          aria-label="Toggle navigation menu"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+
+        <div class="nav-menu" id="nav-menu">
+          <ul class="nav-links">
+            <li><a class="nav-link" href="index.html">Home</a></li>
+            <li><a class="nav-link" href="browse-items.html">Browse Items</a></li>
+            <li><a class="nav-link" href="index.html#how-it-works">How It Works</a></li>
+          </ul>
+          <div class="nav-actions">
+            <a class="btn btn--ghost btn--sm" href="login.html">Login</a>
+            <a class="btn btn--primary btn--sm" href="register.html" aria-current="page">Register</a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="auth-section" aria-labelledby="register-heading">
+      <div class="container">
+        <div class="auth-wrapper auth-wrapper--wide">
+          <div class="card auth-card">
+            <div class="auth-header">
+              <span class="section-eyebrow">University Account Setup</span>
+              <h1 class="auth-title" id="register-heading">Create an Account</h1>
+              <p class="auth-subtitle">
+                Register as an Arba Minch University student or staff member to report and claim campus items.
+              </p>
+            </div>
+
+            <div class="notice-banner notice-banner--info" role="note">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <line x1="12" y1="16" x2="12" y2="12" />
+                <line x1="12" y1="8" x2="12.01" y2="8" />
+              </svg>
+              <span>
+                <strong>Phase 1 Frontend Prototype:</strong> Form fields are validated on the client side only. No account is created or saved in a database or browser storage.
+              </span>
+            </div>
+
+            <div id="register-feedback" hidden></div>
+
+            <form class="form-stack" id="register-form" novalidate>
+              <div class="form-group">
+                <label class="form-label" for="reg-fullname">Full Name</label>
+                <input
+                  class="form-control"
+                  id="reg-fullname"
+                  name="full_name"
+                  type="text"
+                  autocomplete="name"
+                  placeholder="e.g., Abebe Kebede"
+                  aria-describedby="reg-fullname-error"
+                  required
+                />
+                <span class="form-error" id="reg-fullname-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="reg-email">University Email</label>
+                  <input
+                    class="form-control"
+                    id="reg-email"
+                    name="email"
+                    type="email"
+                    autocomplete="email"
+                    placeholder="name@amu.edu.et"
+                    aria-describedby="reg-email-error"
+                    required
+                  />
+                  <span class="form-error" id="reg-email-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="reg-campus-id">
+                    Student or Staff ID
+                    <span class="form-label-optional">(Optional)</span>
+                  </label>
+                  <input
+                    class="form-control"
+                    id="reg-campus-id"
+                    name="campus_id"
+                    type="text"
+                    placeholder="e.g., NSR/1234/16"
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="reg-phone">Phone Number</label>
+                <input
+                  class="form-control"
+                  id="reg-phone"
+                  name="phone"
+                  type="tel"
+                  autocomplete="tel"
+                  placeholder="e.g., +251 912 345 678"
+                  aria-describedby="reg-phone-error"
+                  required
+                />
+                <span class="form-error" id="reg-phone-error" aria-live="polite"></span>
+              </div>
+
+              <fieldset class="role-group" aria-describedby="reg-account-type-error">
+                <legend>Account Type</legend>
+                <label class="role-option" for="role-student">
+                  <input id="role-student" name="account_type" type="radio" value="student" checked />
+                  <span>
+                    <span class="role-option-title">Student</span>
+                    <span class="role-option-desc">Undergraduate or postgraduate</span>
+                  </span>
+                </label>
+
+                <label class="role-option" for="role-staff">
+                  <input id="role-staff" name="account_type" type="radio" value="staff" />
+                  <span>
+                    <span class="role-option-title">Staff</span>
+                    <span class="role-option-desc">Academic or administrative staff</span>
+                  </span>
+                </label>
+              </fieldset>
+              <span class="form-error" id="reg-account-type-error" aria-live="polite"></span>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="reg-password">Password</label>
+                  <div class="password-field">
+                    <input
+                      class="form-control"
+                      id="reg-password"
+                      name="password"
+                      type="password"
+                      autocomplete="new-password"
+                      placeholder="Create a password"
+                      aria-describedby="reg-password-hint reg-password-error"
+                      required
+                    />
+                    <button
+                      class="password-toggle"
+                      type="button"
+                      data-toggle-password="reg-password"
+                      aria-pressed="false"
+                      aria-label="Show password"
+                    >
+                      Show
+                    </button>
+                  </div>
+                  <span class="form-hint" id="reg-password-hint">At least 8 characters.</span>
+                  <span class="form-error" id="reg-password-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="reg-confirm-password">Confirm Password</label>
+                  <div class="password-field">
+                    <input
+                      class="form-control"
+                      id="reg-confirm-password"
+                      name="confirm_password"
+                      type="password"
+                      autocomplete="new-password"
+                      placeholder="Re-enter password"
+                      aria-describedby="reg-confirm-password-error"
+                      required
+                    />
+                    <button
+                      class="password-toggle"
+                      type="button"
+                      data-toggle-password="reg-confirm-password"
+                      aria-pressed="false"
+                      aria-label="Show confirm password"
+                    >
+                      Show
+                    </button>
+                  </div>
+                  <span class="form-error" id="reg-confirm-password-error" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="checkbox-label" for="reg-terms">
+                  <input
+                    id="reg-terms"
+                    name="terms"
+                    type="checkbox"
+                    aria-describedby="reg-terms-error"
+                    required
+                  />
+                  <span>
+                    I confirm I am an Arba Minch University member and agree to the platform terms and honest reporting guidelines.
+                  </span>
+                </label>
+                <span class="form-error" id="reg-terms-error" aria-live="polite"></span>
+              </div>
+
+              <button class="btn btn--primary btn--lg btn--full" type="submit">
+                Create Account
+              </button>
+            </form>
+
+            <p class="auth-footer">
+              Already have an account?
+              <a class="text-link" href="login.html">Login here</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2 class="footer-brand">AMU Campus Lost &amp; Found</h2>
+          <p class="footer-desc">
+            A dedicated university service platform helping Arba Minch University students and staff report, search, verify, and reclaim lost belongings across campus.
+          </p>
+          <span class="footer-uni-tag">Arba Minch University Community Service</span>
+        </div>
+
+        <nav aria-label="Footer platform links">
+          <h3 class="footer-heading">Platform Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="browse-items.html">Browse Items</a></li>
+            <li><a href="report-lost.html">Report Lost Item</a></li>
+            <li><a href="report-found.html">Report Found Item</a></li>
+            <li><a href="index.html#how-it-works">How It Works</a></li>
+          </ul>
+        </nav>
+
+        <nav aria-label="Footer account and portal links">
+          <h3 class="footer-heading">Account &amp; Portals</h3>
+          <ul class="footer-links">
+            <li><a href="login.html">Login</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="dashboard.html">User Dashboard</a></li>
+            <li><a href="my-reports.html">My Reports</a></li>
+            <li><a href="admin/dashboard.html">Admin Portal</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="current-year">2026</span> AMU Campus Lost &amp; Found Management System.</span>
+        <span>Built for Arba Minch University &mdash; Phase 1 Frontend Foundation.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="assets/js/main.js"></script>
+  <script defer src="assets/js/utils/validators.js"></script>
+  <script defer src="assets/js/pages/auth.js"></script>
+</body>
+</html>

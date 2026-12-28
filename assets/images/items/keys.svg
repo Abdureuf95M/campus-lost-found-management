@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" role="img" aria-label="Dormitory keys and personal belongings illustration">
+  <rect width="400" height="260" fill="#F0FDF4" />
+  <circle cx="96" cy="196" r="42" fill="#DCFCE7" />
+  <circle cx="144" cy="128" r="42" stroke="#14532D" stroke-width="12" fill="#FFFFFF" />
+  <circle cx="144" cy="128" r="14" fill="#16A34A" />
+  <rect x="182" y="120" width="124" height="18" rx="6" fill="#14532D" />
+  <rect x="242" y="138" width="16" height="22" rx="3" fill="#14532D" />
+  <rect x="272" y="138" width="16" height="30" rx="3" fill="#14532D" />
+  <rect x="116" y="64" width="56" height="22" rx="11" fill="#DCFCE7" stroke="#16A34A" stroke-width="2" />
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" role="img" aria-label="Leather wallet illustration">
+  <rect width="400" height="260" fill="#F0FDF4" />
+  <circle cx="96" cy="64" r="36" fill="#DCFCE7" />
+  <rect x="92" y="72" width="212" height="126" rx="18" fill="#1F2937" />
+  <rect x="108" y="88" width="180" height="94" rx="12" stroke="#4B5563" stroke-width="2" stroke-dasharray="6 4" />
+  <rect x="236" y="114" width="80" height="44" rx="10" fill="#14532D" stroke="#FFFFFF" stroke-width="2.5" />
+  <circle cx="258" cy="136" r="8" fill="#DCFCE7" />
+  <rect x="126" y="106" width="84" height="10" rx="5" fill="#DCFCE7" opacity="0.3" />
+</svg>

@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="View public details for a sample found item and start a prototype ownership claim."
+  />
+  <title>Item Details — AMU Campus Lost &amp; Found</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-base-path="." data-page="item-details">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Responsive Navigation Header -->
+  <header class="site-header" id="site-header">
+    <div class="container">
+      <nav class="navbar" aria-label="Primary navigation">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="7" />
+              <path d="M21 21l-4.35-4.35" />
+              <path d="M8.5 11l1.7 1.7L13.8 9" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-title">AMU Lost &amp; Found</span>
+            <span class="brand-subtitle">Arba Minch University</span>
+          </span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+          aria-label="Toggle navigation menu"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+
+        <div class="nav-menu" id="nav-menu">
+          <ul class="nav-links">
+            <li><a class="nav-link" href="index.html">Home</a></li>
+            <li><a class="nav-link nav-link--active" href="browse-items.html">Browse Items</a></li>
+            <li><a class="nav-link" href="index.html#how-it-works">How It Works</a></li>
+          </ul>
+          <div class="nav-actions">
+            <a class="btn btn--ghost btn--sm" href="login.html">Login</a>
+            <a class="btn btn--primary btn--sm" href="register.html">Register</a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="browse-section" aria-label="Found item details">
+      <div class="container">
+        <div class="breadcrumb-bar">
+          <a class="btn btn--ghost btn--sm" href="browse-items.html">
+            &larr; Return to Browse Items
+          </a>
+        </div>
+
+        <div class="notice-banner notice-banner--info" role="note">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" />
+            <line x1="12" y1="16" x2="12" y2="12" />
+            <line x1="12" y1="8" x2="12.01" y2="8" />
+          </svg>
+          <span>
+            <strong>Phase 1 Sample Preview:</strong> Displayed item details come from local JavaScript sample data only. No finder personal contact information or private verification clues are shown publicly.
+          </span>
+        </div>
+
+        <!-- Missing Item Fallback -->
+        <div class="card empty-state" id="item-not-found" hidden>
+          <span class="icon-box" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10" />
+              <line x1="12" y1="8" x2="12" y2="12" />
+              <line x1="12" y1="16" x2="12.01" y2="16" />
+            </svg>
+          </span>
+          <h2>Sample Item Not Found</h2>
+          <p>
+            The requested sample item ID could not be found. Return to the found items catalog to choose an available listing.
+          </p>
+          <a class="btn btn--primary" href="browse-items.html">Return to Browse Items</a>
+        </div>
+
+        <!-- Item Details Container -->
+        <div id="item-details-container">
+          <div class="details-grid">
+            <!-- Large Item Photograph -->
+            <div class="card details-media-card">
+              <div class="details-photo-frame">
+                <img
+                  id="detail-image"
+                  src="assets/images/items/electronics.svg"
+                  alt="Found item photograph"
+                />
+              </div>
+            </div>
+
+            <!-- Public Item Information -->
+            <article class="card details-info-card">
+              <div class="details-badges">
+                <span class="badge badge--found">Found Item</span>
+                <span class="badge badge--green" id="detail-category">Electronics</span>
+                <span class="badge badge--neutral" id="detail-id">F-301</span>
+              </div>
+
+              <h1 class="details-title" id="detail-title">Casio fx-991EX Scientific Calculator</h1>
+
+              <p class="details-description" id="detail-description">
+                Black scientific calculator with protective slide-on cover left on a desk after an afternoon engineering lecture. Handed in at the Main Campus Security Desk.
+              </p>
+
+              <dl class="details-facts">
+                <div class="details-fact">
+                  <dt>Found Location</dt>
+                  <dd id="detail-location">Main Campus — Lecture Hall B2</dd>
+                </div>
+                <div class="details-fact">
+                  <dt>Date Found</dt>
+                  <dd id="detail-date">2026-12-13</dd>
+                </div>
+                <div class="details-fact" style="grid-column: 1 / -1;">
+                  <dt>Designated Collection Desk</dt>
+                  <dd id="detail-office">Main Campus Lost &amp; Found Office (Admin Block, Room 102)</dd>
+                </div>
+              </dl>
+
+              <div class="privacy-box" role="note" style="margin-bottom: 0;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                </svg>
+                <div>
+                  <span class="privacy-box-title">Finder Privacy &amp; Verification Policy</span>
+                  <p class="privacy-box-text">
+                    Finder personal contact information and private identifying marks are withheld from public view. Claimants must verify ownership through authorized campus staff.
+                  </p>
+                </div>
+              </div>
+
+              <div class="details-actions">
+                <button
+                  class="btn btn--primary btn--lg"
+                  id="claim-item-btn"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="claim-panel"
+                >
+                  Claim This Item
+                </button>
+                <a class="btn btn--secondary btn--lg" href="browse-items.html">
+                  Return to Browse Items
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Prototype Claim Verification Form (Revealed on Click) -->
+          <section class="card claim-panel" id="claim-panel" hidden aria-labelledby="claim-panel-heading">
+            <div class="form-section-header">
+              <span class="form-section-step" aria-hidden="true">!</span>
+              <div>
+                <h2 class="form-section-title" id="claim-panel-heading">Submit Ownership Claim (Prototype)</h2>
+                <p class="form-section-desc">
+                  Provide identifying details that only the rightful owner would know. No data is stored in Phase 1.
+                </p>
+              </div>
+            </div>
+
+            <div id="claim-feedback" hidden></div>
+
+            <form class="form-stack" id="claim-prototype-form" novalidate>
+              <div class="form-group">
+                <label class="form-label" for="claim-email">
+                  Your University Email <span class="required-mark" aria-hidden="true">*</span>
+                </label>
+                <input
+                  class="form-control"
+                  id="claim-email"
+                  type="email"
+                  placeholder="name@amu.edu.et"
+                  aria-describedby="claim-email-error"
+                  required
+                />
+                <span class="form-error" id="claim-email-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="claim-proof">
+                  Ownership Verification Details <span class="required-mark" aria-hidden="true">*</span>
+                </label>
+                <textarea
+                  class="form-control"
+                  id="claim-proof"
+                  placeholder="Describe unique marks, serial suffix, contents, or details confirming this belonging is yours..."
+                  aria-describedby="claim-proof-error"
+                  required
+                ></textarea>
+                <span class="form-error" id="claim-proof-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-actions-bar">
+                <button class="btn btn--ghost" id="cancel-claim-btn" type="button">Cancel</button>
+                <button class="btn btn--primary" type="submit">Validate Claim Details</button>
+              </div>
+            </form>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2 class="footer-brand">AMU Campus Lost &amp; Found</h2>
+          <p class="footer-desc">
+            A dedicated university service platform helping Arba Minch University students and staff report, search, verify, and reclaim lost belongings across campus.
+          </p>
+          <span class="footer-uni-tag">Arba Minch University Community Service</span>
+        </div>
+
+        <nav aria-label="Footer platform links">
+          <h3 class="footer-heading">Platform Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="browse-items.html">Browse Items</a></li>
+            <li><a href="report-lost.html">Report Lost Item</a></li>
+            <li><a href="report-found.html">Report Found Item</a></li>
+            <li><a href="index.html#how-it-works">How It Works</a></li>
+          </ul>
+        </nav>
+
+        <nav aria-label="Footer account and portal links">
+          <h3 class="footer-heading">Account &amp; Portals</h3>
+          <ul class="footer-links">
+            <li><a href="login.html">Login</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="dashboard.html">User Dashboard</a></li>
+            <li><a href="my-reports.html">My Reports</a></li>
+            <li><a href="admin/dashboard.html">Admin Portal</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="current-year">2026</span> AMU Campus Lost &amp; Found Management System.</span>
+        <span>Built for Arba Minch University &mdash; Phase 1 Frontend Foundation.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="api/items-data.php"></script>
+  <script defer src="assets/js/main.js"></script>
+  <script defer src="assets/js/utils/validators.js"></script>
+  <script defer src="assets/js/pages/item-details.js"></script>
+</body>
+</html>

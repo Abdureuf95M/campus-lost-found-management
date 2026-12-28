@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 440" fill="none" role="img" aria-labelledby="heroSvgTitle heroSvgDesc">
+  <title id="heroSvgTitle">Arba Minch University Campus Lost and Found Platform Illustration</title>
+  <desc id="heroSvgDesc">Stylized university service dashboard card showing matched lost and found campus belongings including a student ID card, backpack, and laptop with verified ownership badges.</desc>
+
+  <!-- Soft Campus Backdrop -->
+  <rect x="20" y="20" width="520" height="400" rx="28" fill="#DCFCE7" />
+  <circle cx="485" cy="75" r="46" fill="#BBF7D0" opacity="0.7" />
+  <circle cx="72" cy="365" r="38" fill="#BBF7D0" opacity="0.7" />
+
+  <!-- Subtle Campus Building Silhouette -->
+  <path d="M70 112 L160 72 L250 112 V155 H70 Z" fill="#14532D" opacity="0.10" />
+  <rect x="92" y="114" width="16" height="24" rx="2" fill="#14532D" opacity="0.16" />
+  <rect x="124" y="114" width="16" height="24" rx="2" fill="#14532D" opacity="0.16" />
+  <rect x="156" y="114" width="16" height="24" rx="2" fill="#14532D" opacity="0.16" />
+  <rect x="188" y="114" width="16" height="24" rx="2" fill="#14532D" opacity="0.16" />
+
+  <!-- Main White Service Card -->
+  <rect x="52" y="64" width="456" height="312" rx="18" fill="#FFFFFF" stroke="#D1E7D8" stroke-width="2" />
+
+  <!-- Card Header Bar -->
+  <rect x="52" y="64" width="456" height="54" rx="18" fill="#14532D" />
+  <rect x="52" y="96" width="456" height="22" fill="#14532D" />
+  <circle cx="82" cy="91" r="11" fill="#DCFCE7" />
+  <path d="M77 91 L80.5 94.5 L87 87.5" stroke="#14532D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="104" y="83" width="150" height="8" rx="4" fill="#FFFFFF" />
+  <rect x="104" y="96" width="96" height="5" rx="2.5" fill="#BBF7D0" opacity="0.85" />
+  <rect x="382" y="80" width="102" height="22" rx="11" fill="#16A34A" />
+  <rect x="398" y="88.5" width="70" height="5" rx="2.5" fill="#FFFFFF" />
+
+  <!-- Item Row 1: Student ID Card (Matched / Verified) -->
+  <rect x="76" y="138" width="408" height="64" rx="12" fill="#F8FAF7" stroke="#E2ECE5" stroke-width="1.5" />
+  <rect x="92" y="150" width="40" height="40" rx="10" fill="#DCFCE7" />
+  <rect x="100" y="159" width="24" height="18" rx="3" stroke="#14532D" stroke-width="2" fill="#FFFFFF" />
+  <circle cx="107" cy="167" r="3" fill="#16A34A" />
+  <line x1="113" y1="165" x2="120" y2="165" stroke="#14532D" stroke-width="1.8" stroke-linecap="round" />
+  <line x1="113" y1="170" x2="119" y2="170" stroke="#14532D" stroke-width="1.8" stroke-linecap="round" />
+  <rect x="146" y="154" width="142" height="9" rx="4.5" fill="#1F2937" />
+  <rect x="146" y="170" width="186" height="6" rx="3" fill="#6B7280" opacity="0.45" />
+  <rect x="380" y="156" width="88" height="26" rx="13" fill="#DCFCE7" />
+  <circle cx="394" cy="169" r="4" fill="#16A34A" />
+  <rect x="404" y="166" width="50" height="6" rx="3" fill="#14532D" />
+
+  <!-- Item Row 2: Laptop / Electronics -->
+  <rect x="76" y="214" width="408" height="64" rx="12" fill="#F8FAF7" stroke="#E2ECE5" stroke-width="1.5" />
+  <rect x="92" y="226" width="40" height="40" rx="10" fill="#DCFCE7" />
+  <rect x="101" y="236" width="22" height="15" rx="2" stroke="#14532D" stroke-width="2" fill="#FFFFFF" />
+  <path d="M98 254 H126" stroke="#14532D" stroke-width="2.2" stroke-linecap="round" />
+  <rect x="146" y="230" width="164" height="9" rx="4.5" fill="#1F2937" />
+  <rect x="146" y="246" width="140" height="6" rx="3" fill="#6B7280" opacity="0.45" />
+  <rect x="380" y="232" width="88" height="26" rx="13" fill="#FEF3C7" />
+  <circle cx="394" cy="245" r="4" fill="#D97706" />
+  <rect x="404" y="242" width="50" height="6" rx="3" fill="#92400E" />
+
+  <!-- Item Row 3: Campus Backpack / Keys -->
+  <rect x="76" y="290" width="408" height="64" rx="12" fill="#F8FAF7" stroke="#E2ECE5" stroke-width="1.5" />
+  <rect x="92" y="302" width="40" height="40" rx="10" fill="#DCFCE7" />
+  <rect x="102" y="313" width="20" height="20" rx="5" stroke="#14532D" stroke-width="2" fill="#FFFFFF" />
+  <path d="M107 313 V310 C107 308 117 308 117 310 V313" stroke="#14532D" stroke-width="2" />
+  <line x1="106" y1="322" x2="118" y2="322" stroke="#16A34A" stroke-width="2" stroke-linecap="round" />
+  <rect x="146" y="306" width="128" height="9" rx="4.5" fill="#1F2937" />
+  <rect x="146" y="322" width="170" height="6" rx="3" fill="#6B7280" opacity="0.45" />
+  <rect x="380" y="308" width="88" height="26" rx="13" fill="#DCFCE7" />
+  <circle cx="394" cy="321" r="4" fill="#16A34A" />
+  <rect x="404" y="318" width="50" height="6" rx="3" fill="#14532D" />
+
+  <!-- Floating Verification Badge -->
+  <rect x="314" y="346" width="212" height="54" rx="14" fill="#14532D" />
+  <circle cx="344" cy="373" r="14" fill="#16A34A" />
+  <path d="M338 373 L342 377 L350 369" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="368" y="362" width="126" height="8" rx="4" fill="#FFFFFF" />
+  <rect x="368" y="376" width="94" height="6" rx="3" fill="#DCFCE7" opacity="0.85" />
+</svg>

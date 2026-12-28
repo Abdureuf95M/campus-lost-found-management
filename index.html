@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Campus Lost & Found Management System for Arba Minch University students and staff to report, search, verify, and recover lost belongings."
+  />
+  <title>AMU Campus Lost &amp; Found — Home</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-base-path="." data-page="home">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Responsive Navigation Header -->
+  <header class="site-header" id="site-header">
+    <div class="container">
+      <nav class="navbar" aria-label="Primary navigation">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="7" />
+              <path d="M21 21l-4.35-4.35" />
+              <path d="M8.5 11l1.7 1.7L13.8 9" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-title">AMU Lost &amp; Found</span>
+            <span class="brand-subtitle">Arba Minch University</span>
+          </span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+          aria-label="Toggle navigation menu"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+
+        <div class="nav-menu" id="nav-menu">
+          <ul class="nav-links">
+            <li><a class="nav-link nav-link--active" href="index.html" aria-current="page">Home</a></li>
+            <li><a class="nav-link" href="browse-items.html">Browse Items</a></li>
+            <li><a class="nav-link" href="#how-it-works">How It Works</a></li>
+          </ul>
+          <div class="nav-actions">
+            <a class="btn btn--ghost btn--sm" href="login.html">Login</a>
+            <a class="btn btn--primary btn--sm" href="register.html">Register</a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <span class="hero-badge">
+              <span class="hero-badge-dot" aria-hidden="true"></span>
+              Official University Service Platform
+            </span>
+            <h1 class="hero-title" id="hero-heading">
+              Lost Something on Campus? Let's Help You Find It.
+            </h1>
+            <p class="hero-description">
+              A centralized lost and found platform built for Arba Minch University students and staff. Report misplaced belongings, publish found items, search campus listings, and recover your property through verified ownership checks.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn--primary btn--lg" href="report-lost.html">Report Lost Item</a>
+              <a class="btn btn--secondary btn--lg" href="browse-items.html?type=found">Browse Found Items</a>
+            </div>
+            <div class="hero-campuses">
+              <strong>Serving AMU Campuses:</strong>
+              <span>Main Campus · Abaya · Chamo · Kulfo · Nech Sar · Sawla</span>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <img
+              src="assets/images/hero-campus-lost-found.svg"
+              alt="Illustration of the Arba Minch University Campus Lost and Found platform displaying matched student ID card, laptop, and backpack items with ownership verification status"
+              width="560"
+              height="440"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="section" id="how-it-works" aria-labelledby="how-it-works-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Simple 4-Step Process</span>
+          <h2 class="section-title" id="how-it-works-heading">How It Works</h2>
+          <p class="section-subtitle">
+            From reporting a missing item to verified collection at your campus office, every step is structured for speed and trust.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="card step-card">
+            <div class="step-header">
+              <span class="icon-box" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                  <polyline points="14 2 14 8 20 8" />
+                  <line x1="12" y1="18" x2="12" y2="12" />
+                  <line x1="9" y1="15" x2="15" y2="15" />
+                </svg>
+              </span>
+              <span class="step-number">Step 01</span>
+            </div>
+            <div>
+              <h3 class="step-title">Report a Lost Item</h3>
+              <p class="step-text">
+                Submit a clear description, category, last seen campus location, and approximate time your item went missing.
+              </p>
+            </div>
+          </article>
+
+          <article class="card step-card">
+            <div class="step-header">
+              <span class="icon-box" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </span>
+              <span class="step-number">Step 02</span>
+            </div>
+            <div>
+              <h3 class="step-title">Report a Found Item</h3>
+              <p class="step-text">
+                Students or staff who discover unattended belongings log item details and note where the item was handed in.
+              </p>
+            </div>
+          </article>
+
+          <article class="card step-card">
+            <div class="step-header">
+              <span class="icon-box" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  <path d="M9 12l2 2 4-4" />
+                </svg>
+              </span>
+              <span class="step-number">Step 03</span>
+            </div>
+            <div>
+              <h3 class="step-title">Verify Ownership</h3>
+              <p class="step-text">
+                Owners submit an ownership claim with identifying proof, which authorized campus administrators review carefully.
+              </p>
+            </div>
+          </article>
+
+          <article class="card step-card">
+            <div class="step-header">
+              <span class="icon-box" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </span>
+              <span class="step-number">Step 04</span>
+            </div>
+            <div>
+              <h3 class="step-title">Recover Your Belongings</h3>
+              <p class="step-text">
+                Once approved, visit the designated campus lost and found desk with your AMU ID to collect your item safely.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section section--surface" id="features" aria-labelledby="features-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Platform Capabilities</span>
+          <h2 class="section-title" id="features-heading">Built for Reliability Across Campus</h2>
+          <p class="section-subtitle">
+            Designed to replace scattered notice boards and informal messaging groups with one organized university portal.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="card feature-card">
+            <span class="icon-box" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7" />
+                <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z" />
+              </svg>
+            </span>
+            <div>
+              <h3 class="feature-title">Easy Reporting</h3>
+              <p class="feature-text">
+                Structured lost and found submission forms capture essential item attributes, campus buildings, and dates without clutter.
+              </p>
+            </div>
+          </article>
+
+          <article class="card feature-card">
+            <span class="icon-box" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8" />
+                <line x1="21" y1="21" x2="16.65" y2="16.65" />
+              </svg>
+            </span>
+            <div>
+              <h3 class="feature-title">Search and Matching</h3>
+              <p class="feature-text">
+                Quickly browse and filter reported items by type, category, campus location, and report date to spot matches faster.
+              </p>
+            </div>
+          </article>
+
+          <article class="card feature-card">
+            <span class="icon-box" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+              </svg>
+            </span>
+            <div>
+              <h3 class="feature-title">Secure Ownership Verification</h3>
+              <p class="feature-text">
+                Every claim goes through administrator review using unique identifying marks so items return only to their rightful owners.
+              </p>
+            </div>
+          </article>
+
+          <article class="card feature-card">
+            <span class="icon-box" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                <path d="M6 12v5c3 3 9 3 12 0v-5" />
+              </svg>
+            </span>
+            <div>
+              <h3 class="feature-title">University-Focused Service</h3>
+              <p class="feature-text">
+                Tailored specifically for Arba Minch University students, faculty, and administrative staff across all campus locations.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="section" id="categories" aria-labelledby="categories-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Browse by Category</span>
+          <h2 class="section-title" id="categories-heading">Commonly Reported Categories</h2>
+          <p class="section-subtitle">
+            Select a category to explore reported lost and found items across Arba Minch University.
+          </p>
+        </div>
+
+        <div class="categories-grid">
+          <a class="card category-card" href="browse-items.html?category=electronics" aria-label="Browse Electronics items">
+            <div class="category-top">
+              <span class="icon-box" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
+                  <line x1="8" y1="21" x2="16" y2="21" />
+                  <line x1="12" y1="17" x2="12" y2="21" />
+                </svg>
+              </span>
+              <span class="category-arrow" aria-hidden="true">&rarr;</span>
+            </div>
+            <div>
+              <h3 class="category-title">Electronics</h3>
+              <p class="category-desc">Laptops, smartphones, scientific calculators, chargers, headphones, and USB flash drives.</p>
+            </div>
+          </a>
+
+          <a class="card category-card" href="browse-items.html?category=id-cards" aria-label="Browse Identification Cards">
+            <div class="category-top">
+              <span class="icon-box" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="5" width="20" height="14" rx="2" />
+                  <circle cx="8" cy="12" r="2" />
+                  <line x1="13" y1="10" x2="19" y2="10" />
+                  <line x1="13" y1="14" x2="17" y2="14" />
+                </svg>
+              </span>
+              <span class="category-arrow" aria-hidden="true">&rarr;</span>
+            </div>
+            <div>
+              <h3 class="category-title">Identification Cards</h3>
+              <p class="category-desc">AMU student ID cards, staff badges, library cards, meal cards, and national IDs.</p>
+            </div>
+          </a>
+
+          <a class="card category-card" href="browse-items.html?category=bags" aria-label="Browse Bags">
+            <div class="category-top">
+              <span class="icon-box" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 7V6a6 6 0 0 1 12 0v1" />
+                  <rect x="4" y="7" width="16" height="14" rx="3" />
+                  <line x1="8" y1="12" x2="16" y2="12" />
+                </svg>
+              </span>
+              <span class="category-arrow" aria-hidden="true">&rarr;</span>
+            </div>
+            <div>
+              <h3 class="category-title">Bags</h3>
+              <p class="category-desc">Backpacks, laptop sleeves, shoulder bags, and sports bags left in lecture halls or cafeterias.</p>
+            </div>
+          </a>
+
+          <a class="card category-card" href="browse-items.html?category=wallets" aria-label="Browse Wallets">
+            <div class="category-top">
+              <span class="icon-box" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 12V8H6a2 2 0 0 1-2-2c0-1.1.9-2 2-2h12v4" />
+                  <path d="M4 6v12c0 1.1.9 2 2 2h14v-4" />
+                  <path d="M18 12a2 2 0 0 0 0 4h4v-4z" />
+                </svg>
+              </span>
+              <span class="category-arrow" aria-hidden="true">&rarr;</span>
+            </div>
+            <div>
+              <h3 class="category-title">Wallets</h3>
+              <p class="category-desc">Leather wallets, cardholders, coin purses, and bank cards recovered around campus walkways.</p>
+            </div>
+          </a>
+
+          <a class="card category-card" href="browse-items.html?category=books" aria-label="Browse Books">
+            <div class="category-top">
+              <span class="icon-box" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                  <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+                </svg>
+              </span>
+              <span class="category-arrow" aria-hidden="true">&rarr;</span>
+            </div>
+            <div>
+              <h3 class="category-title">Books</h3>
+              <p class="category-desc">Course textbooks, engineering manuals, library books, and handwritten lecture notebooks.</p>
+            </div>
+          </a>
+
+          <a class="card category-card" href="browse-items.html?category=other" aria-label="Browse Other Belongings">
+            <div class="category-top">
+              <span class="icon-box" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="7.5" cy="15.5" r="5.5" />
+                  <path d="m21 2-9.6 9.6" />
+                  <path d="m15.5 7.5 3 3L22 7l-3-3" />
+                </svg>
+              </span>
+              <span class="category-arrow" aria-hidden="true">&rarr;</span>
+            </div>
+            <div>
+              <h3 class="category-title">Other Belongings</h3>
+              <p class="category-desc">Dormitory keys, eyeglasses, watches, umbrellas, water bottles, and lab coats.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Statistics Section (Clearly Labeled Illustrative Sample Data) -->
+    <section class="section section--accent-tint" id="statistics" aria-labelledby="stats-heading">
+      <div class="container">
+        <div class="stats-panel">
+          <div class="stats-header">
+            <div>
+              <h2 id="stats-heading">Platform Snapshot (Illustrative Sample)</h2>
+              <p>Sample metrics showing how campus recovery activity will be summarized in the live system.</p>
+            </div>
+            <span class="stats-demo-badge">Illustrative Sample Figures</span>
+          </div>
+
+          <div class="stats-grid">
+            <div class="stat-card">
+              <span class="stat-value">120+</span>
+              <span class="stat-label">Sample Reunited Items</span>
+              <span class="stat-note">Illustrative demo figure</span>
+            </div>
+
+            <div class="stat-card">
+              <span class="stat-value">48</span>
+              <span class="stat-label">Sample Active Listings</span>
+              <span class="stat-note">Illustrative lost &amp; found posts</span>
+            </div>
+
+            <div class="stat-card">
+              <span class="stat-value">6</span>
+              <span class="stat-label">AMU Campus Hubs</span>
+              <span class="stat-note">Sample campus coverage model</span>
+            </div>
+
+            <div class="stat-card">
+              <span class="stat-value">24 hrs</span>
+              <span class="stat-label">Sample Avg. Review Time</span>
+              <span class="stat-note">Illustrative verification target</span>
+            </div>
+          </div>
+
+          <p class="stats-disclaimer">
+            * Notice: The numbers displayed in this section are illustrative placeholder figures created for Phase 1 frontend demonstration and do not represent official Arba Minch University statistics.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2 class="footer-brand">AMU Campus Lost &amp; Found</h2>
+          <p class="footer-desc">
+            A dedicated university service platform helping Arba Minch University students and staff report, search, verify, and reclaim lost belongings across campus.
+          </p>
+          <span class="footer-uni-tag">Arba Minch University Community Service</span>
+        </div>
+
+        <nav aria-label="Footer platform links">
+          <h3 class="footer-heading">Platform Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="browse-items.html">Browse Items</a></li>
+            <li><a href="report-lost.html">Report Lost Item</a></li>
+            <li><a href="report-found.html">Report Found Item</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+          </ul>
+        </nav>
+
+        <nav aria-label="Footer account and portal links">
+          <h3 class="footer-heading">Account &amp; Portals</h3>
+          <ul class="footer-links">
+            <li><a href="login.html">Login</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="dashboard.html">User Dashboard</a></li>
+            <li><a href="my-reports.html">My Reports</a></li>
+            <li><a href="admin/dashboard.html">Admin Portal</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="current-year">2026</span> AMU Campus Lost &amp; Found Management System.</span>
+        <span>Built for Arba Minch University &mdash; Phase 1 Frontend Foundation.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="assets/js/main.js"></script>
+</body>
+</html>
